@@ -1,0 +1,179 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 50 27% 96%;
+    --foreground: 149 16% 18%;
+    --card: 0 0% 100%;
+    --card-foreground: 149 16% 18%;
+    --primary: 153 38% 29%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 70 20% 92%;
+    --secondary-foreground: 149 16% 18%;
+    --muted: 70 20% 92%;
+    --muted-foreground: 153 8% 43%;
+    --accent: 38 42% 49%;
+    --accent-foreground: 149 16% 18%;
+    --destructive: 2 68% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 72 15% 83%;
+    --input: 72 15% 83%;
+    --ring: 153 38% 29%;
+    --surface-elevated: 70 20% 92%;
+    --surface-overlay: 0 0% 100%;
+    --success: 150 52% 35%;
+    --warning: 36 82% 48%;
+    --info: 211 70% 44%;
+    --map-surface: 50 27% 96%;
+    --chart-grid: 72 15% 83%;
+    --radius: 0.625rem;
+  }
+
+  .dark {
+    --background: 210 11.1111% 7.0588%;
+    --foreground: 240 4.7619% 95.8824%;
+    --card: 210 10% 11.7647%;
+    --card-foreground: 240 4.7619% 95.8824%;
+    --primary: 0 0% 63.9216%;
+    --primary-foreground: 210 11.1111% 7.0588%;
+    --secondary: 210 8.8889% 17.6471%;
+    --secondary-foreground: 240 4.878% 83.9216%;
+    --muted: 210 8.8889% 17.6471%;
+    --muted-foreground: 240 5.0279% 64.902%;
+    --accent: 210 8.8889% 17.6471%;
+    --accent-foreground: 240 4.7619% 95.8824%;
+    --destructive: 2 78% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 8.5% 28%;
+    --input: 210 8.5% 28%;
+    --ring: 0 0% 63.9216%;
+    --surface-elevated: 210 8.8889% 17.6471%;
+    --surface-overlay: 210 8.8889% 17.6471%;
+    --success: 156 66% 44%;
+    --warning: 38 92% 58%;
+    --info: 217 91% 68%;
+    --map-surface: 210 11.1111% 7.0588%;
+    --chart-grid: 0 0% 45.098%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    background-image:
+      radial-gradient(circle at 18% 0%, hsl(var(--primary) / 0.055), transparent 28rem),
+      radial-gradient(circle at 92% 12%, hsl(var(--info) / 0.035), transparent 24rem);
+  }
+
+  .dark body {
+    background-image:
+      radial-gradient(circle at 18% 0%, hsl(var(--primary) / 0.035), transparent 28rem);
+  }
+
+  ::selection {
+    background: hsl(var(--primary) / 0.22);
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+  }
+}
+
+.gl-page {
+  animation: gl-page-enter 220ms ease-out both;
+}
+
+.gl-panel {
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--card));
+  box-shadow: 0 12px 32px hsl(222 42% 4% / 0.08);
+}
+
+.dark .gl-panel {
+  box-shadow: 0 14px 38px hsl(0 0% 0% / 0.32);
+}
+
+.gl-interactive {
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.gl-interactive:hover {
+  border-color: hsl(var(--primary) / 0.38);
+  box-shadow: 0 10px 28px hsl(222 42% 4% / 0.10);
+  transform: translateY(-1px);
+}
+
+.dark .gl-interactive:hover {
+  box-shadow: 0 10px 28px hsl(0 0% 0% / 0.24);
+}
+
+.gl-app-shell {
+  height: 100vh;
+  height: 100dvh;
+}
+
+.gl-grid {
+  background-image:
+    linear-gradient(hsl(var(--border) / 0.32) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(var(--border) / 0.32) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.gl-chart-enter {
+  transform-origin: left center;
+  animation: gl-chart-enter 480ms cubic-bezier(.2,.75,.25,1) both;
+}
+
+.gl-kpi {
+  position: relative;
+  overflow: hidden;
+}
+
+.gl-kpi::after {
+  content: "";
+  position: absolute;
+  inset: auto -20% -60% 20%;
+  height: 90%;
+  border-radius: 999px;
+  background: hsl(var(--primary) / 0.055);
+  pointer-events: none;
+}
+
+@keyframes gl-page-enter {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes gl-chart-enter {
+  from { opacity: 0; transform: scaleX(.72); }
+  to { opacity: 1; transform: scaleX(1); }
+}
+
+@keyframes shimmer {
+  100% { transform: translateX(100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.tabular-nums-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
