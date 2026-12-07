@@ -1,0 +1,28 @@
+name: gramlens-validation-20261205
+
+services:
+  postgres:
+    image: postgis/postgis:16-3.4-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${GRAMLENS_VALIDATION_DB_USER:?Set GRAMLENS_VALIDATION_DB_USER}
+      POSTGRES_PASSWORD: ${GRAMLENS_VALIDATION_DB_PASSWORD:?Set GRAMLENS_VALIDATION_DB_PASSWORD}
+      POSTGRES_DB: gramlens_validation_release_20261205
+    ports:
+      - "127.0.0.1:55439:5432"
+    volumes:
+      - validation_postgis_data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pg_isready -U \"$${POSTGRES_USER}\" -d \"$${POSTGRES_DB}\"",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 15s
+
+volumes:
+  validation_postgis_data:
+    name: gramlens_validation_postgis_data_20261205

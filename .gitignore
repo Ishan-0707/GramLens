@@ -1,0 +1,64 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+backend/.dev_oidc_key.pem
+backend/.dev_owner_credentials.local.txt
+*.pem
+*.key
+*credentials*.txt
+*credentials*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+playwright-report/
+test-results/
+
+# Logs & OS
+*.log
+.gramlens-logs/
+.gramlens-runtime.json
+.DS_Store
+Thumbs.db
+
+# Browser and temporary artifacts
+.vite/
+.cache/
+browser-profile/
+playwright/.cache/
+tmp/
+temp/
+*.tmp
+
+# Local databases and exports
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.dump
+*.sqlite-shm
+*.sqlite-wal
+
+# Large/raw Khordha source downloads
+data/khordha_pilot/raw/
+
+# Keep project documentation local-only and out of future Git pushes.
+*.md
+data/khordha_pilot/**/*.md

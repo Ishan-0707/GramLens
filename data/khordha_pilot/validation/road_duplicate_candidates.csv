@@ -1,0 +1,327 @@
+orams_segment_id,orams_name,orams_class,orams_length_m,osm_segment_id,osm_name,osm_class,osm_length_m,overlap_pct_of_shorter,reconciliation_action
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,4588.57,osm:way/1239344951,OSM unclassified,vr,559.95,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,4588.57,osm:way/1364918870,OSM tertiary,mdr,1094.85,68.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,4588.57,osm:way/1364918872,NH16,nh,121.99,48.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,4588.57,osm:way/1364918874,NH16,nh,125.96,45.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,4588.57,osm:way/1364918877,NH16,nh,623.32,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,4588.57,osm:way/1364918878,NH16,nh,622.24,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,4588.57,osm:way/1364919192,NH16,nh,3710.99,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,4588.57,osm:way/1364919194,NH16,nh,3707.8,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,4588.57,osm:way/1370447615,OSM tertiary,mdr,741.22,63.9,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,4588.57,osm:way/1370447616,OSM tertiary,mdr,730.71,50.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1348.4,osm:way/218557128,NH16,nh,139.22,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1348.4,osm:way/218557129,NH16,nh,139.14,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1348.4,osm:way/1291211249,NH16,nh,1626.95,63.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1348.4,osm:way/1291211250,NH16,nh,1630.76,63.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1348.4,osm:way/1364918871,NH16,nh,214.38,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1348.4,osm:way/1364918872,NH16,nh,121.99,84.1,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1348.4,osm:way/1364918873,NH16,nh,213.42,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1348.4,osm:way/1364918874,NH16,nh,125.96,77.2,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1348.4,osm:way/1364918875,NH16,nh,73.06,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1348.4,osm:way/1364918876,NH16,nh,72.69,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/86143438,NH16,nh,1863.89,98.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/218557130,NH16,nh,1866.42,97.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/622056062,OSM footway,footpath,19.95,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/622056064,OSM footway,footpath,20.12,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/622056066,OSM footway,footpath,27.67,87.9,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/1239344939,OSM secondary,sh,831.79,52.3,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/1239344940,OSM secondary,sh,41.77,82.4,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/1291247263,NH16,nh,1250.05,84.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/1291247264,NH16,nh,1245.55,85.2,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/1351829382,OSM tertiary,mdr,16.8,80.3,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/1351829946,OSM tertiary,mdr,415.28,54.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/1351829948,OSM tertiary,mdr,1020.44,98.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/1351829949,OSM tertiary,mdr,90.25,85.3,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/1351829950,OSM tertiary,mdr,85.87,75.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/1351829951,OSM tertiary,mdr,236.44,71.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/1351829952,NH16,nh,887.09,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/1351829953,NH16,nh,881.17,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/1351829954,NH16,nh,25.07,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,3761.31,osm:way/1351829955,NH16,nh,28.44,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,13162.38,osm:way/622056066,OSM footway,footpath,27.67,86.9,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,13162.38,osm:way/622056068,OSM footway,footpath,30.67,92.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,13162.38,osm:way/1239344940,OSM secondary,sh,41.77,95.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,13162.38,osm:way/1239344942,OSM tertiary,mdr,3648.38,40.2,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,13162.38,osm:way/1291247260,NH16,nh,2156.04,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,13162.38,osm:way/1291247261,NH16,nh,2196.7,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,13162.38,osm:way/1291247262,NH16,nh,43.6,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,13162.38,osm:way/1351828040,OSM tertiary,mdr,14.25,70.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,13162.38,osm:way/218557131,OSM tertiary,mdr,571.43,84.1,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,13162.38,osm:way/218557132,OSM tertiary,mdr,570.07,79.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,13162.38,osm:way/1291211249,NH16,nh,1626.95,49.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,13162.38,osm:way/1291211250,NH16,nh,1630.76,49.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/617845594,OSM secondary,sh,901.55,48.2,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/622017974,OSM footway,footpath,17.32,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/622021535,OSM footway,footpath,10.67,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/636960103,NH16,nh,18.97,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/636960106,NH16,nh,19.17,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1202225964,OSM secondary,sh,27.02,55.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1209044858,COLLECTOR ROAD,sh,26.66,55.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1209044865,OSM secondary,sh,33.88,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1239344938,OSM secondary,sh,727.43,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1239344939,OSM secondary,sh,831.79,47.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351825236,NH16,nh,380.23,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351825237,OSM footway,footpath,6.75,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351825238,OSM footway,footpath,6.34,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351825239,NH16,nh,37.28,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351825240,OSM footway,footpath,1.52,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351825241,NH16,nh,381.09,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351825242,OSM footway,footpath,8.6,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351825243,NH16,nh,36.91,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351825244,OSM footway,footpath,10.38,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351835759,OSM secondary,sh,12.77,94.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351835760,OSM secondary,sh,14.24,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351847659,OSM secondary,sh,8.82,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351847660,OSM secondary,sh,35.45,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351847661,NH16,nh,1052.08,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351847662,NH16,nh,39.92,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351847663,NH16,nh,1053.57,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1351847664,NH16,nh,46.65,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,1582.64,osm:way/1364917629,Bata Mangala Road,sh,46.04,87.1,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/617845594,OSM secondary,sh,901.55,43.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/624536134,Khurda Bypass,nh,632.33,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/636960103,NH16,nh,18.97,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/636960106,NH16,nh,19.17,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/636960109,NH16,nh,135.64,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/636960113,NH16,nh,128.6,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/1209044868,Khurda Bypass,nh,342.22,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/1351837152,Khurda Bypass,nh,29.56,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/1351837153,Khurda Bypass,nh,15.22,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/1351837154,OSM secondary,sh,10.21,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/1351837257,Khurda Bypass,nh,245.28,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/1351846313,OSM secondary,sh,14.63,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/1351846314,OSM secondary,sh,285.55,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/1351847665,OSM secondary,sh,16.25,71.1,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,773.62,osm:way/1364917629,Bata Mangala Road,sh,46.04,82.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/218593904,Chilika Bypass,nh,2705.53,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/289995435,nimikheta road,vr,37.93,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/291958571,Chilika Bypass,nh,2695.19,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/636960083,Chilika Bypass,nh,44.82,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/636960084,Chilika Bypass,nh,3865.94,71.9,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/636960085,Chilika Bypass,nh,44.67,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/636960086,Chilika Bypass,nh,3880.96,71.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/1366200858,OSM residential,vr,541.5,90.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/1366200859,OSM residential,vr,58.38,86.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/1366200860,Chilika Bypass,nh,584.53,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/1366200861,Chilika Bypass,nh,12.98,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/1366200862,Chilika Bypass,nh,575.06,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/1366200863,Chilika Bypass,nh,12.46,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/1366201595,Chilika Bypass,nh,375.17,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/1366201596,Chilika Bypass,nh,34.32,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/1366201597,Chilika Bypass,nh,371.08,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/1366201598,Chilika Bypass,nh,34.54,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_nh.geojson:19293,O-RAMS NH_BOUNDARY Segment,nh,6800.91,osm:way/1366204545,OSM residential,vr,381.41,78.6,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/617845570,KHURDHA MAIN ROAD,sh,1677.02,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/617845583,OSM secondary,sh,10.87,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/617845584,KHURDHA MAIN ROAD,sh,1646.09,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/617845586,OSM secondary,sh,20.55,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/617845613,OSM residential,vr,38.16,53.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/619512697,OSM secondary,sh,11.27,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/620571467,OSM secondary,sh,20.75,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/620574288,OSM secondary,sh,29.97,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/620574290,OSM primary,sh,16.28,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/620574292,OSM secondary,sh,28.68,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/620574294,OSM tertiary,mdr,14.64,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/623469989,OSM track,track,58.9,77.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/1209044859,OSM primary,sh,7.21,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/1209044860,OSM primary,sh,8.49,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/1209044861,OSM primary,sh,5.27,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/1209044862,KHURDHA MAIN ROAD,sh,104.81,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/1209044863,KHURDHA MAIN ROAD,sh,47.24,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/1209044864,OSM secondary,sh,8.13,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/1209072888,OSM primary,sh,11.23,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1976.32,osm:way/1351834750,KHURDHA MAIN ROAD,sh,71.42,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1429.63,osm:way/617845573,Khurda Main Road,sh,1235.89,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1429.63,osm:way/620574290,OSM primary,sh,16.28,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1429.63,osm:way/620574294,OSM tertiary,mdr,14.64,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1429.63,osm:way/620574295,OSM secondary,sh,175.43,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1429.63,osm:way/1209044859,OSM primary,sh,7.21,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1429.63,osm:way/1209044860,OSM primary,sh,8.49,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1429.63,osm:way/1209044861,OSM primary,sh,5.27,100.0,retain_both_distinct_provenance
+orams:orams_khordha_state_highways.geojson:18035,O-RAMS SH_BOUNDARY Segment,sh,1429.63,osm:way/1209072888,OSM primary,sh,11.23,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_mdr.geojson:18719,O-RAMS MDR Segment,mdr,2794.61,osm:way/657841660,GODA KHORDHA ROAD,vr,997.64,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_mdr.geojson:18719,O-RAMS MDR Segment,mdr,2794.61,osm:way/657842480,OSM unclassified,vr,5.47,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_mdr.geojson:18719,O-RAMS MDR Segment,mdr,2794.61,osm:way/866585133,Khordha Town to IIT Road,sh,3084.18,64.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,736.89,osm:way/377572016,Bata Mangala Road,sh,708.05,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,736.89,osm:way/618567012,Bata Mangala Road,sh,704.5,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,736.89,osm:way/620574288,OSM secondary,sh,29.97,82.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,736.89,osm:way/620574290,OSM primary,sh,16.28,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,736.89,osm:way/620574292,OSM secondary,sh,28.68,88.9,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,736.89,osm:way/620574294,OSM tertiary,mdr,14.64,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,736.89,osm:way/636960103,NH16,nh,18.97,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,736.89,osm:way/636960106,NH16,nh,19.17,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,736.89,osm:way/1209044859,OSM primary,sh,7.21,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,736.89,osm:way/1209044860,OSM primary,sh,8.49,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,736.89,osm:way/1209044861,OSM primary,sh,5.27,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,736.89,osm:way/1209072888,OSM primary,sh,11.23,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,736.89,osm:way/1364917629,Bata Mangala Road,sh,46.04,98.1,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,1705.09,osm:way/378081480,TLC ROAD,sh,1396.24,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,1705.09,osm:way/617845577,TLC ROAD,sh,201.43,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,1705.09,osm:way/618567013,TLC Road,sh,1687.73,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,1705.09,osm:way/620574290,OSM primary,sh,16.28,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,1705.09,osm:way/620574294,OSM tertiary,mdr,14.64,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,1705.09,osm:way/1209044859,OSM primary,sh,7.21,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,1705.09,osm:way/1209044860,OSM primary,sh,8.49,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,1705.09,osm:way/1209044861,OSM primary,sh,5.27,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18963,O-RAMS Road_Data/2 Segment,vr,1705.09,osm:way/1209072888,OSM primary,sh,11.23,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18552,O-RAMS Road_Data/2 Segment,vr,9029.26,osm:way/218557140,Naya Jagannath Sadak,sh,2390.84,99.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18552,O-RAMS Road_Data/2 Segment,vr,9029.26,osm:way/598546940,Naya Jagannath Sadak,sh,868.62,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18552,O-RAMS Road_Data/2 Segment,vr,9029.26,osm:way/866547139,Naya Jagannath Sadak,sh,3191.94,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18552,O-RAMS Road_Data/2 Segment,vr,9029.26,osm:way/1071919963,Naya Jagannath Sadak,sh,14.38,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18552,O-RAMS Road_Data/2 Segment,vr,9029.26,osm:way/1071919964,Naya Jagannath Sadak,sh,3.29,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:5763727,O-RAMS Road_Data/2 Segment,vr,4330.32,osm:way/1528734685,Naya Jagannath Sadak,sh,5164.85,82.4,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6096515,O-RAMS Road_Data/2 Segment,vr,745.07,osm:way/618060112,OSM residential,vr,233.19,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6096515,O-RAMS Road_Data/2 Segment,vr,745.07,osm:way/618060114,OSM residential,vr,585.7,74.2,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6096515,O-RAMS Road_Data/2 Segment,vr,745.07,osm:way/624419214,OSM residential,vr,103.79,42.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6096515,O-RAMS Road_Data/2 Segment,vr,580.48,osm:way/563857715,OSM residential,vr,1178.47,64.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6096515,O-RAMS Road_Data/2 Segment,vr,580.48,osm:way/618567021,OSM residential,vr,460.86,43.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6096515,O-RAMS Road_Data/2 Segment,vr,580.48,osm:way/624419214,OSM residential,vr,103.79,76.1,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6096521,O-RAMS Road_Data/2 Segment,vr,363.22,osm:way/618056172,OSM residential,vr,314.9,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6096521,O-RAMS Road_Data/2 Segment,vr,363.22,osm:way/624419214,OSM residential,vr,103.79,63.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6092931,O-RAMS Road_Data/2 Segment,vr,120.1,osm:way/619211090,Bhaliabadi Rd,vr,352.55,118.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6092931,O-RAMS Road_Data/2 Segment,vr,136.19,osm:way/619211090,Bhaliabadi Rd,vr,352.55,83.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6092931,O-RAMS Road_Data/2 Segment,vr,136.19,osm:way/619211092,OSM residential,vr,85.02,98.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6092931,O-RAMS Road_Data/2 Segment,vr,139.11,osm:way/619211090,Bhaliabadi Rd,vr,352.55,50.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6092931,O-RAMS Road_Data/2 Segment,vr,139.11,osm:way/619211091,OSM residential,vr,155.63,99.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6092931,O-RAMS Road_Data/2 Segment,vr,139.11,osm:way/619211092,OSM residential,vr,85.02,48.9,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6092931,O-RAMS Road_Data/2 Segment,vr,139.11,osm:way/747336306,OSM residential,vr,50.1,41.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6092931,O-RAMS Road_Data/2 Segment,vr,102.21,osm:way/1251019899,OSM residential,vr,98.72,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6092926,O-RAMS Road_Data/2 Segment,vr,380.97,osm:way/1202288451,OSM residential,vr,33.44,68.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6092926,O-RAMS Road_Data/2 Segment,vr,380.97,osm:way/1202793048,OSM residential,vr,296.89,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6092926,O-RAMS Road_Data/2 Segment,vr,292.34,osm:way/618056177,OSM residential,vr,265.28,79.1,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6092926,O-RAMS Road_Data/2 Segment,vr,292.34,osm:way/621757702,OSM residential,vr,113.89,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378185,O-RAMS Road_Data/2 Segment,vr,15428.89,osm:way/218534716,OSM tertiary,mdr,6694.52,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378185,O-RAMS Road_Data/2 Segment,vr,15428.89,osm:way/1156478319,OSM unclassified,vr,2049.49,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6092926,O-RAMS Road_Data/2 Segment,vr,130.27,osm:way/1251021734,OSM residential,vr,187.91,112.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/617845580,COLLECTOR ROAD,sh,768.84,97.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/617845581,COLLECTOR ROAD,sh,722.89,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/617845583,OSM secondary,sh,10.87,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/620571467,OSM secondary,sh,20.75,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/622021535,OSM footway,footpath,10.67,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/622056096,OSM residential,vr,4.83,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/1202225964,OSM secondary,sh,27.02,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/1202250239,OSM service,vr,8.64,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/1209044857,OSM service,vr,8.74,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/1209044858,COLLECTOR ROAD,sh,26.66,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/1209044863,KHURDHA MAIN ROAD,sh,47.24,56.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/1209044864,OSM secondary,sh,8.13,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/1209044865,OSM secondary,sh,33.88,61.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/1351825237,OSM footway,footpath,6.75,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/1351825239,NH16,nh,37.28,93.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/1351825242,OSM footway,footpath,8.6,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/1351825243,NH16,nh,36.91,96.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,768.0,osm:way/1351847660,OSM secondary,sh,35.45,82.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/618297429,Bajpur road,vr,391.21,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/618302546,Satsang Road,unknown,124.35,43.9,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/622017974,OSM footway,footpath,17.32,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/622021535,OSM footway,footpath,10.67,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/662657230,OSM unclassified,vr,234.98,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/866526238,Bajpur road,vr,30.13,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/866526239,Bajpur road,vr,1621.89,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/866533571,Bajapur Rd,vr,1077.73,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/1202225964,OSM secondary,sh,27.02,54.2,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/1209044858,COLLECTOR ROAD,sh,26.66,41.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/1209044865,OSM secondary,sh,33.88,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/1209044866,OSM unclassified,vr,230.67,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/1351825237,OSM footway,footpath,6.75,52.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/1351825239,NH16,nh,37.28,95.3,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/1351825242,OSM footway,footpath,8.6,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/1351825243,NH16,nh,36.91,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/1351825244,OSM footway,footpath,10.38,74.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/1351847659,OSM secondary,sh,8.82,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378176,O-RAMS Road_Data/2 Segment,vr,9741.81,osm:way/1351847660,OSM secondary,sh,35.45,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378180,O-RAMS Road_Data/2 Segment,vr,2311.78,osm:way/561540718,Dalatola-Bangida-Khurdha Road,sh,6535.21,101.3,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378180,O-RAMS Road_Data/2 Segment,vr,2311.78,osm:way/563997278,OSM unclassified,vr,38.28,53.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18024,O-RAMS Road_Data/2 Segment,vr,5000.19,osm:way/146694043,OSM secondary,sh,8417.67,99.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18024,O-RAMS Road_Data/2 Segment,vr,5000.19,osm:way/619512716,OSM secondary_link,sh,27.19,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18024,O-RAMS Road_Data/2 Segment,vr,5000.19,osm:way/619512718,OSM secondary_link,sh,20.29,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18024,O-RAMS Road_Data/2 Segment,vr,5000.19,osm:way/619512719,OSM rest_area,unknown,59.32,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18024,O-RAMS Road_Data/2 Segment,vr,5000.19,osm:way/619512720,OSM rest_area,unknown,46.31,67.2,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18024,O-RAMS Road_Data/2 Segment,vr,5000.19,osm:way/619512721,OSM rest_area,unknown,43.84,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18024,O-RAMS Road_Data/2 Segment,vr,5000.19,osm:way/622056066,OSM footway,footpath,27.67,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18024,O-RAMS Road_Data/2 Segment,vr,5000.19,osm:way/1239344940,OSM secondary,sh,41.77,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18024,O-RAMS Road_Data/2 Segment,vr,5000.19,osm:way/1291247265,OSM secondary_link,sh,22.44,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:18024,O-RAMS Road_Data/2 Segment,vr,5000.19,osm:way/1291247267,OSM tertiary,mdr,33.83,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6414802,O-RAMS Road_Data/2 Segment,vr,6019.22,osm:way/772889048,Balugaon Main Road,sh,28.53,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6414802,O-RAMS Road_Data/2 Segment,vr,6019.22,osm:way/772889049,Balugaon Main Road,sh,3275.43,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6414802,O-RAMS Road_Data/2 Segment,vr,6019.22,osm:way/774515234,Balugaon Main Road,sh,2778.93,89.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6414814,O-RAMS Road_Data/2 Segment,vr,5794.78,osm:way/146694043,OSM secondary,sh,8417.67,60.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6414814,O-RAMS Road_Data/2 Segment,vr,5794.78,osm:way/146694044,DALATOLA-GADAMANTIRI- SIKO ROAD,sh,6071.21,40.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6414814,O-RAMS Road_Data/2 Segment,vr,5794.78,osm:way/618578390,OSM road,unknown,37.61,67.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6414814,O-RAMS Road_Data/2 Segment,vr,5794.78,osm:way/618578391,OSM road,unknown,50.58,59.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6414814,O-RAMS Road_Data/2 Segment,vr,5794.78,osm:way/618578418,OSM residential,vr,34.0,59.4,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6414814,O-RAMS Road_Data/2 Segment,vr,5794.78,osm:way/618947407,Dalatola,sh,26.01,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378180,O-RAMS Road_Data/2 Segment,vr,8530.45,osm:way/617653502,Dalatola-Khurdha Road,sh,3867.19,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378180,O-RAMS Road_Data/2 Segment,vr,8530.45,osm:way/618947407,Dalatola,sh,26.01,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6378180,O-RAMS Road_Data/2 Segment,vr,8530.45,osm:way/561540718,Dalatola-Bangida-Khurdha Road,sh,6535.21,64.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/377572016,Bata Mangala Road,sh,708.05,476.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/617845573,Khurda Main Road,sh,1235.89,107.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/617845576,OSM tertiary,mdr,70.03,191.3,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/617845577,TLC ROAD,sh,201.43,43.4,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/618567012,Bata Mangala Road,sh,704.5,495.1,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/618567013,TLC Road,sh,1687.73,107.1,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/620574288,OSM secondary,sh,29.97,432.9,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/620574290,OSM primary,sh,16.28,312.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/620574292,OSM secondary,sh,28.68,415.1,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/620574294,OSM tertiary,mdr,14.64,280.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/620574295,OSM secondary,sh,175.43,57.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/1209044859,OSM primary,sh,7.21,138.2,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/1209044860,OSM primary,sh,8.49,162.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/1209044861,OSM primary,sh,5.27,101.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,5.22,osm:way/1209072888,OSM primary,sh,11.23,215.3,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,533.46,osm:way/564006620,OSM tertiary,mdr,1134.74,88.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,533.46,osm:way/617845576,OSM tertiary,mdr,70.03,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,533.46,osm:way/620574288,OSM secondary,sh,29.97,67.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,533.46,osm:way/620574290,OSM primary,sh,16.28,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,533.46,osm:way/620574292,OSM secondary,sh,28.68,70.4,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,533.46,osm:way/620574294,OSM tertiary,mdr,14.64,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,533.46,osm:way/1209044859,OSM primary,sh,7.21,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,533.46,osm:way/1209044861,OSM primary,sh,5.27,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,533.46,osm:way/1209072888,OSM primary,sh,11.23,58.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577257,O-RAMS Road_Data/2 Segment,vr,533.46,osm:way/1387161486,OSM residential,vr,49.28,47.1,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577292,O-RAMS Road_Data/2 Segment,vr,446.59,osm:way/618060084,OSM residential,vr,458.91,102.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577295,O-RAMS Road_Data/2 Segment,vr,561.6,osm:way/618060082,OSM residential,vr,638.41,104.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577298,O-RAMS Road_Data/2 Segment,vr,151.45,osm:way/623472223,OSM residential,vr,158.15,104.4,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577301,O-RAMS Road_Data/2 Segment,vr,82.64,osm:way/564006738,OSM residential,vr,1323.04,48.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577301,O-RAMS Road_Data/2 Segment,vr,82.64,osm:way/623472224,OSM residential,vr,106.3,126.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6577304,O-RAMS Road_Data/2 Segment,vr,194.04,osm:way/623472225,OSM residential,vr,197.49,101.8,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756240,O-RAMS Road_Data/2 Segment,vr,224.13,osm:way/618060118,OSM residential,vr,836.84,115.4,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756240,O-RAMS Road_Data/2 Segment,vr,200.38,osm:way/563857715,OSM residential,vr,1178.47,107.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756244,O-RAMS Road_Data/2 Segment,vr,70.26,osm:way/618567021,OSM residential,vr,460.86,161.1,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756244,O-RAMS Road_Data/2 Segment,vr,243.17,osm:way/618567021,OSM residential,vr,460.86,95.9,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756244,O-RAMS Road_Data/2 Segment,vr,89.69,osm:way/618567022,OSM track,track,305.12,140.1,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756249,O-RAMS Road_Data/2 Segment,vr,372.89,osm:way/1155678793,OSM residential,vr,172.82,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756249,O-RAMS Road_Data/2 Segment,vr,372.89,osm:way/1202792659,OSM track,track,188.32,72.9,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756249,O-RAMS Road_Data/2 Segment,vr,372.89,osm:way/1251034114,OSM residential,vr,87.07,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756249,O-RAMS Road_Data/2 Segment,vr,191.36,osm:way/1155678736,OSM residential,vr,211.35,108.2,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756249,O-RAMS Road_Data/2 Segment,vr,191.36,osm:way/1252820877,OSM residential,vr,14.89,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756253,O-RAMS Road_Data/2 Segment,vr,194.55,osm:way/618567020,OSM residential,vr,196.92,95.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756253,O-RAMS Road_Data/2 Segment,vr,194.55,osm:way/1251017400,OSM residential,vr,38.14,81.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756253,O-RAMS Road_Data/2 Segment,vr,396.95,osm:way/618060121,OSM residential,vr,531.04,58.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756253,O-RAMS Road_Data/2 Segment,vr,396.95,osm:way/1155678819,OSM residential,vr,84.79,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756253,O-RAMS Road_Data/2 Segment,vr,396.95,osm:way/1251017400,OSM residential,vr,38.14,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756253,O-RAMS Road_Data/2 Segment,vr,396.95,osm:way/1251017401,OSM residential,vr,70.08,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756257,O-RAMS Road_Data/2 Segment,vr,510.3,osm:way/618060118,OSM residential,vr,836.84,102.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756257,O-RAMS Road_Data/2 Segment,vr,510.3,osm:way/618060119,OSM residential,vr,32.15,74.5,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:6756257,O-RAMS Road_Data/2 Segment,vr,510.3,osm:way/1251017400,OSM residential,vr,38.14,81.4,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7357766,O-RAMS Road_Data/2 Segment,vr,7074.25,osm:way/966258152,OSM unclassified,vr,472.7,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7357766,O-RAMS Road_Data/2 Segment,vr,7074.25,osm:way/966258159,OSM unclassified,vr,4.31,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7357766,O-RAMS Road_Data/2 Segment,vr,7074.25,osm:way/966258160,OSM unclassified,vr,7.12,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7357766,O-RAMS Road_Data/2 Segment,vr,7074.25,osm:way/966258161,OSM unclassified,vr,6452.52,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7357766,O-RAMS Road_Data/2 Segment,vr,7074.25,osm:way/966258162,OSM unclassified,vr,68.62,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7357784,O-RAMS Road_Data/2 Segment,vr,10652.56,osm:way/218557145,OSM tertiary,mdr,3709.42,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7357784,O-RAMS Road_Data/2 Segment,vr,10652.56,osm:way/464085843,OSM tertiary,mdr,270.97,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7357784,O-RAMS Road_Data/2 Segment,vr,10652.56,osm:way/866150470,OSM residential,vr,61.13,47.2,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7357784,O-RAMS Road_Data/2 Segment,vr,10652.56,osm:way/866151579,OSM tertiary,mdr,707.83,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7357784,O-RAMS Road_Data/2 Segment,vr,10652.56,osm:way/866151584,OSM tertiary,mdr,32.64,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7357784,O-RAMS Road_Data/2 Segment,vr,10652.56,osm:way/866526941,OSM tertiary,mdr,3786.57,84.9,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7357784,O-RAMS Road_Data/2 Segment,vr,10652.56,osm:way/866601131,OSM residential,vr,28.67,76.7,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7358051,O-RAMS Road_Data/2 Segment,vr,7581.81,osm:way/90646340,OSM tertiary,mdr,15098.92,96.9,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7753120,O-RAMS Road_Data/2 Segment,vr,8202.13,osm:way/1534631932,OSM unclassified,vr,11409.64,84.1,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7753120,O-RAMS Road_Data/2 Segment,vr,15978.03,osm:way/1534631865,OSM unclassified,vr,43.0,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7753120,O-RAMS Road_Data/2 Segment,vr,15978.03,osm:way/1534631866,OSM unclassified,vr,10464.35,83.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7753120,O-RAMS Road_Data/2 Segment,vr,15978.03,osm:way/1534631875,OSM unclassified,vr,5857.43,45.6,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7753124,O-RAMS Road_Data/2 Segment,vr,5900.89,osm:way/1534631888,OSM unclassified,vr,5890.39,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7753127,O-RAMS Road_Data/2 Segment,vr,11336.55,osm:way/289993460,saliaa diyam kenal,vr,318.63,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7753127,O-RAMS Road_Data/2 Segment,vr,11336.55,osm:way/289993461,way to salia dayam kenal,vr,88.03,100.0,retain_both_distinct_provenance
+orams:orams_khordha_roads_static_full.geojson:7753127,O-RAMS Road_Data/2 Segment,vr,11336.55,osm:way/326347783,OSM unclassified,vr,3912.28,100.0,retain_both_distinct_provenance

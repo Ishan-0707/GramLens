@@ -1,0 +1,24 @@
+services:
+  # Local development database only. Production must supply a managed TLS database URL.
+  postgres:
+    image: postgis/postgis:16-3.4-alpine
+    container_name: gramlens-postgis
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-gramlens}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in the local environment}
+      POSTGRES_DB: ${POSTGRES_DB:-gramlens}
+    ports:
+      - "${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      - gramlens_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-gramlens} -d ${POSTGRES_DB:-gramlens}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 15s
+
+volumes:
+  gramlens_pgdata:
+    name: gramlens_pgdata
