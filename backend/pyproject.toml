@@ -1,0 +1,17 @@
+[project]
+name = "gramlens-backend"
+version = "0.1.0"
+description = "GramLens Rural Development Intelligence & Planning Platform — Phase 1 Backend Foundation"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

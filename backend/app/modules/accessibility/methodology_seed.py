@@ -1,0 +1,217 @@
+"""Baseline Phase 6 methodology configuration, travel speeds, norms, and E2SFCA parameters."""
+
+from typing import Any
+
+DEFAULT_ACCESSIBILITY_METHODOLOGY: dict[str, Any] = {
+    "version_code": "v1.0-phase6",
+    "name": "Phase 6 GIS Accessibility & Connectivity Baseline",
+    "description": (
+        "Evaluates road-network shortest paths, straight-line comparisons, seasonal speed "
+        "assumptions, configurable category thresholds, service-area polygons, and E2SFCA."
+    ),
+    "travel_modes_json": {
+        "speed_basis": "model_assumption",
+        "disclaimer": (
+            "Modeled travel speeds by road class, surface type, condition, and season. "
+            "Not actual observed floating-car speeds."
+        ),
+        "modes": {
+            "walking": {
+                "label": "Walking (Pedestrian)",
+                "default_speed_kmh": 4.5,
+                "by_surface_kmh": {
+                    "paved": 4.8,
+                    "gravel": 4.2,
+                    "unpaved": 3.8,
+                    "earthen": 3.5,
+                    "unknown": 4.0,
+                },
+                "monsoon_multiplier": 0.78,
+                "condition_multiplier": {
+                    "good": 1.0,
+                    "fair": 0.92,
+                    "poor": 0.80,
+                    "critical": 0.65,
+                    "not_assessed": 0.95,
+                },
+            },
+            "cycling": {
+                "label": "Cycling",
+                "default_speed_kmh": 12.0,
+                "by_surface_kmh": {
+                    "paved": 14.0,
+                    "gravel": 10.5,
+                    "unpaved": 8.0,
+                    "earthen": 6.5,
+                    "unknown": 10.0,
+                },
+                "monsoon_multiplier": 0.65,
+                "condition_multiplier": {
+                    "good": 1.0,
+                    "fair": 0.88,
+                    "poor": 0.70,
+                    "critical": 0.45,
+                    "not_assessed": 0.90,
+                },
+            },
+            "motorized": {
+                "label": "Motorized Vehicle (2W/4W Rural Transport)",
+                "default_speed_kmh": 25.0,
+                "by_road_class_kmh": {
+                    "nh": 48.0,
+                    "sh": 38.0,
+                    "mdr": 30.0,
+                    "odr": 24.0,
+                    "vr": 20.0,
+                    "track": 12.0,
+                    "footpath": 0.0,
+                    "unknown": 18.0,
+                },
+                "by_surface_multiplier": {
+                    "paved": 1.0,
+                    "gravel": 0.72,
+                    "unpaved": 0.55,
+                    "earthen": 0.42,
+                    "unknown": 0.75,
+                },
+                "monsoon_multiplier": 0.68,
+                "condition_multiplier": {
+                    "good": 1.0,
+                    "fair": 0.85,
+                    "poor": 0.65,
+                    "critical": 0.40,
+                    "not_assessed": 0.90,
+                },
+            },
+        },
+    },
+    "category_thresholds_json": {
+        "healthcare": {
+            "category_name": "Healthcare",
+            "threshold_minutes": 30.0,
+            "default_mode": "motorized",
+            "norm_distance_m": None,
+            "threshold_authority_type": "gramlens_assessment_rule",
+            "source": "GramLens IPHS emergency/PHC planning benchmark assumption",
+            "rationale": "30-min motorized golden-hour primary care access benchmark.",
+            "applicability": "Primary Health Centres (PHC), CHC & Sub-Centres across rural blocks.",
+        },
+        "education": {
+            "category_name": "Education",
+            "threshold_minutes": 15.0,
+            "default_mode": "walking",
+            "norm_distance_m": 1000.0,
+            "threshold_authority_type": "official_standard",
+            "source": "RTE Act 2009 / Central RTE Rules Section 6 (2010)",
+            "rationale": (
+                "1 km primary walking catchment (~15 min at 4.5 km/h); 3 km upper primary."
+            ),
+            "applicability": (
+                "Primary schools (1 km / 15 min walk); Upper Primary (3 km / 40 min walk)."
+            ),
+        },
+        "drinking_water": {
+            "category_name": "Drinking Water",
+            "threshold_minutes": 10.0,
+            "default_mode": "walking",
+            "norm_distance_m": 500.0,
+            "threshold_authority_type": "gramlens_assessment_rule",
+            "source": "GramLens rural standpost/community source benchmark",
+            "rationale": "Assesses distance when household FHTC tap connection is absent.",
+            "applicability": "Habitations without household piped water connections.",
+        },
+        "markets": {
+            "category_name": "Markets & Commerce",
+            "threshold_minutes": 30.0,
+            "default_mode": "motorized",
+            "norm_distance_m": None,
+            "threshold_authority_type": "gramlens_assessment_rule",
+            "source": "GramLens agricultural market access rule",
+            "rationale": "Periodic haat / mandi reachability within 30 min motorized trip.",
+            "applicability": "Rural haats, regulated mandis, and cold storage.",
+        },
+        "banking": {
+            "category_name": "Banking & Financial Access",
+            "threshold_minutes": 20.0,
+            "default_mode": "motorized",
+            "norm_distance_m": 5000.0,
+            "threshold_authority_type": "official_standard",
+            "source": "RBI Rural Financial Inclusion Outlet 5 km Guideline",
+            "rationale": "Banking outlet or BC point access within 5 km / 20 min.",
+            "applicability": "All inhabited rural villages.",
+        },
+        "sanitation": {
+            "category_name": "Sanitation & Waste Management",
+            "threshold_minutes": 15.0,
+            "default_mode": "walking",
+            "norm_distance_m": None,
+            "threshold_authority_type": "gramlens_assessment_rule",
+            "source": "GramLens community sanitation planning threshold",
+            "rationale": "Walkable shared sanitation & SWM unit reach.",
+            "applicability": "Villages hosting public sanitary/SWM complexes.",
+        },
+        "electricity": {
+            "category_name": "Electricity & Energy",
+            "threshold_minutes": 30.0,
+            "default_mode": "motorized",
+            "norm_distance_m": None,
+            "threshold_authority_type": "gramlens_assessment_rule",
+            "source": "GramLens substation/maintenance response benchmark",
+            "rationale": "Utility service reach benchmark.",
+            "applicability": "Substations and grid hubs.",
+        },
+        "roads": {
+            "category_name": "Roads & Transport",
+            "threshold_minutes": 15.0,
+            "default_mode": "walking",
+            "norm_distance_m": None,
+            "threshold_authority_type": "gramlens_assessment_rule",
+            "source": "GramLens bus stop / transit point walking access",
+            "rationale": "15-min walk to all-weather transit node.",
+            "applicability": "Rural settlements.",
+        },
+        "telecom": {
+            "category_name": "Telecom & Digital Connectivity",
+            "threshold_minutes": 20.0,
+            "default_mode": "walking",
+            "norm_distance_m": None,
+            "threshold_authority_type": "gramlens_assessment_rule",
+            "source": "GramLens BharatNet / CSC digital access benchmark",
+            "rationale": "Access to digital service hub.",
+            "applicability": "Gram Panchayat / village digital kiosks.",
+        },
+        "agriculture": {
+            "category_name": "Agriculture & Livestock",
+            "threshold_minutes": 25.0,
+            "default_mode": "motorized",
+            "norm_distance_m": None,
+            "threshold_authority_type": "gramlens_assessment_rule",
+            "source": "GramLens agri-input & veterinary support threshold",
+            "rationale": "Reasonable motorized access for input procurement.",
+            "applicability": "PACS, CHCs, veterinary centres.",
+        },
+        "other_public": {
+            "category_name": "Panchayat, PDS & Public Assets",
+            "threshold_minutes": 20.0,
+            "default_mode": "walking",
+            "norm_distance_m": None,
+            "threshold_authority_type": "gramlens_assessment_rule",
+            "source": "GramLens GP Bhavan / Fair Price Shop reach benchmark",
+            "rationale": "Routine citizen access to GP office & ration depot.",
+            "applicability": "All villages.",
+        },
+    },
+    "e2sfca_config_json": {
+        "method_name": "Stepped-Decay E2SFCA",
+        "decay_bands": [
+            {"max_ratio": 0.33, "weight": 1.0, "label": "Core Band (0-33% threshold)"},
+            {"max_ratio": 0.67, "weight": 0.68, "label": "Mid Band (33-67% threshold)"},
+            {"max_ratio": 1.0, "weight": 0.22, "label": "Outer Band (67-100% threshold)"},
+        ],
+        "scale_factor": 10000.0,
+        "requires_population": True,
+        "requires_facility_capacity": True,
+        "requires_valid_network": True,
+        "capacity_metric_keys": ["beds", "student_capacity", "classrooms"],
+    },
+}

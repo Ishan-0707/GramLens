@@ -1,0 +1,4 @@
+facility_name,category_code,facility_type_code,geographic_lgd_code,external_identifier,latitude,longitude,operational_status,physical_condition,classrooms,doctors
+Synthetic E2E Primary School East,education,primary_school,09010101,SYN-UDISE-101,20.035,78.035,operational,fair,5,
+Synthetic E2E Health Sub Centre,healthcare,sub_centre,09010101,SYN-NIN-201,20.042,78.042,partially_operational,poor,,1
+Synthetic Bad Coordinate Asset,education,primary_school,09010101,SYN-BAD-999,145.0,78.040,operational,good,2,

@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "official_name": "Synthetic Test State",
+        "admin_level": "state",
+        "local_level_label": "Test State",
+        "lgd_code": "09",
+        "census_code": "SYN-ST-09",
+        "synthetic_note": "Strictly synthetic QA fixture - not real geography"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [78.0, 20.0],
+            [78.2, 20.0],
+            [78.2, 20.2],
+            [78.0, 20.2],
+            [78.0, 20.0]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "official_name": "Synthetic Test District Alpha",
+        "admin_level": "district",
+        "lgd_code": "0901",
+        "parent_lgd_code": "09",
+        "census_code": "SYN-DT-01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [78.0, 20.0],
+            [78.1, 20.0],
+            [78.1, 20.1],
+            [78.0, 20.1],
+            [78.0, 20.0]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "official_name": "Synthetic Test Block North",
+        "admin_level": "block",
+        "lgd_code": "090101",
+        "parent_lgd_code": "0901"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [78.0, 20.0],
+            [78.08, 20.0],
+            [78.08, 20.08],
+            [78.0, 20.08],
+            [78.0, 20.0]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "official_name": "Synthetic Village East",
+        "admin_level": "village",
+        "lgd_code": "09010101",
+        "parent_lgd_code": "090101",
+        "aliases": "East Hamlet Test; Purba Synthetic"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [78.01, 20.01],
+            [78.06, 20.01],
+            [78.06, 20.06],
+            [78.01, 20.06],
+            [78.01, 20.01]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "official_name": "Synthetic Unmapped Hamlet",
+        "admin_level": "village",
+        "lgd_code": null,
+        "parent_lgd_code": "090101",
+        "external_source_code": "SYN-EXT-99"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [78.07, 20.07]
+      }
+    }
+  ]
+}

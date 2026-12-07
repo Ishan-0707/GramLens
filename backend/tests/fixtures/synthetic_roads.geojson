@@ -1,0 +1,101 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "external_segment_id": "SYN-RD-01",
+        "name": "Synthetic Village East Main Road",
+        "road_class": "mdr",
+        "surface_type": "paved",
+        "physical_condition": "good",
+        "width_m": 5.5,
+        "one_way": "bidirectional",
+        "monsoon_passable": true,
+        "has_bridge_or_culvert": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.02, 20.02],
+          [78.035, 20.035]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "external_segment_id": "SYN-RD-02",
+        "name": "Synthetic East-Health Connector",
+        "road_class": "vr",
+        "surface_type": "gravel",
+        "physical_condition": "fair",
+        "width_m": 3.8,
+        "one_way": "bidirectional",
+        "monsoon_passable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.03505, 20.03505],
+          [78.042, 20.042]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "external_segment_id": "SYN-RD-03",
+        "name": "Synthetic Unmapped Hamlet Seasonal Track",
+        "road_class": "vr",
+        "surface_type": "earthen",
+        "physical_condition": "poor",
+        "width_m": 2.5,
+        "one_way": "bidirectional",
+        "monsoon_passable": false,
+        "seasonal_restricted": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.042, 20.042],
+          [78.07, 20.07]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "external_segment_id": "SYN-RD-ISLAND",
+        "name": "Synthetic Disconnected Island Road",
+        "road_class": "vr",
+        "surface_type": "unpaved",
+        "physical_condition": "poor",
+        "monsoon_passable": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [78.15, 20.15],
+          [78.16, 20.16]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "external_segment_id": "SYN-RD-BAD",
+        "name": "Invalid Out-of-Bounds Road",
+        "road_class": "vr",
+        "surface_type": "paved"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [210.0, 20.0],
+          [210.1, 20.1]
+        ]
+      }
+    }
+  ]
+}
