@@ -1213,8 +1213,8 @@ def build_parser() -> argparse.ArgumentParser:
     )
     import_parser.add_argument(
         "--database-url",
-        default=os.getenv("DATABASE_URL")
-        or "postgresql+psycopg://gramlens:gramlens_dev_password@localhost:5433/gramlens",
+        default=os.getenv("DATABASE_URL"),
+        help="Target local gramlens_validation_* PostgreSQL URL (defaults to DATABASE_URL).",
     )
     import_parser.add_argument(
         "--derive-intelligence",
@@ -1233,8 +1233,8 @@ def build_parser() -> argparse.ArgumentParser:
     )
     verify_parser.add_argument(
         "--database-url",
-        default=os.getenv("DATABASE_URL")
-        or "postgresql+psycopg://gramlens:gramlens_dev_password@localhost:5433/gramlens",
+        default=os.getenv("DATABASE_URL"),
+        help="Target local gramlens_validation_* PostgreSQL URL (defaults to DATABASE_URL).",
     )
     verify_parser.add_argument(
         "--output",
@@ -1254,12 +1254,22 @@ def main(argv: list[str] | None = None) -> int:
                 "verified": True,
             }
         elif args.command == "import":
+            if not args.database_url:
+                raise PilotValidationError(
+                    "Provide --database-url or set DATABASE_URL to a local "
+                    "gramlens_validation_* database."
+                )
             report = import_pilot(
                 args.database_url,
                 derive_intelligence=args.derive_intelligence,
             )
             report["verified"] = True
         else:
+            if not args.database_url:
+                raise PilotValidationError(
+                    "Provide --database-url or set DATABASE_URL to a local "
+                    "gramlens_validation_* database."
+                )
             report = verify_pilot(args.database_url)
 
         rendered = json.dumps(report, indent=2, sort_keys=True)

@@ -216,7 +216,11 @@ def test_dev_local_password_only_fails_closed_outside_local_dev(
             Settings(
                 app_env="staging",
                 dev_local_auth_enabled=False,
-                database_url=db_url,
+                database_url=(
+                    "postgresql+psycopg://gramlens:example@db.example.org:5432/"
+                    "gramlens?sslmode=verify-full"
+                ),
+                cors_origins="https://staging.example.org",
                 supabase_url="https://example.supabase.co",
             )
         )

@@ -121,3 +121,17 @@ def test_import_rolls_back_all_base_records_when_a_stage_fails(
     verify_engine.dispose()
 
     assert count == 0
+
+
+def test_cli_requires_explicit_database_url_without_default_password(
+    monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    monkeypatch.delenv("DATABASE_URL", raising=False)
+
+    for cmd in ("import", "verify"):
+        exit_code = khordha_pilot.main([cmd])
+        captured = capsys.readouterr()
+        assert exit_code == 1
+        assert "Provide --database-url or set DATABASE_URL" in captured.err
+        assert "gramlens_dev_password" not in captured.err

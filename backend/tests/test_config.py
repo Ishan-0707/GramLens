@@ -95,3 +95,74 @@ def test_production_app_disables_api_docs_and_emits_security_headers() -> None:
         assert response.headers["referrer-policy"] == "strict-origin-when-cross-origin"
         assert response.headers["strict-transport-security"] == "max-age=31536000"
         assert response.headers.get("access-control-allow-credentials") is None
+
+
+def test_staging_settings_enforce_hosted_security_and_keep_development_unblocked() -> None:
+    staging_cfg = _production_settings(
+        app_env="staging",
+        cors_origins="https://staging.example.org",
+        supabase_url="https://staging.example.supabase.co",
+    )
+    assert staging_cfg.app_env == "staging"
+
+    with pytest.raises(ValidationError, match="Development-local authentication"):
+        _production_settings(app_env="staging", dev_local_auth_enabled=True)
+
+    with pytest.raises(ValidationError, match="Platform Owner MFA"):
+        _production_settings(app_env="staging", platform_owner_require_mfa=False)
+
+    with pytest.raises(ValidationError, match="Supabase JWT authentication"):
+        _production_settings(app_env="staging", auth_enabled=False)
+
+    with pytest.raises(ValidationError, match="explicit HTTPS origins"):
+        _production_settings(app_env="staging", cors_origins="http://staging.example.org")
+
+    with pytest.raises(ValidationError, match="Supabase authentication endpoints"):
+        _production_settings(app_env="staging", supabase_url="http://staging.example.supabase.co")
+
+    with pytest.raises(ValidationError, match="explicitly require TLS"):
+        _production_settings(
+            app_env="staging",
+            database_url="postgresql+psycopg://gramlens:example-password@db.example.org/gramlens",
+        )
+
+    dev_cfg = Settings(
+        app_env="development",
+        dev_local_auth_enabled=True,
+        database_url="postgresql+psycopg://gramlens:example@localhost:5433/gramlens_validation_dev",
+        cors_origins="http://localhost:5173",
+        supabase_url="http://127.0.0.1:8000/dev-oidc",
+    )
+    assert dev_cfg.app_env == "development"
+    assert dev_cfg.dev_local_auth_enabled is True
+
+
+def test_openapi_docs_enabled_in_development_and_disabled_in_staging_and_production() -> None:
+    dev_app = create_app(
+        settings_override=Settings(
+            app_env="development",
+            dev_local_auth_enabled=False,
+            database_url="postgresql+psycopg://gramlens:example@localhost:5433/gramlens_validation_dev",
+        )
+    )
+    with TestClient(dev_app) as dev_client:
+        assert dev_client.get("/docs").status_code == 200
+        assert dev_client.get("/redoc").status_code == 200
+        assert dev_client.get("/openapi.json").status_code == 200
+        assert dev_client.get("/api/v1/health").status_code == 200
+
+    staging_app = create_app(settings_override=_production_settings(app_env="staging"))
+    with TestClient(staging_app) as staging_client:
+        assert staging_client.get("/docs").status_code == 404
+        assert staging_client.get("/redoc").status_code == 404
+        assert staging_client.get("/openapi.json").status_code == 404
+        health = staging_client.get("/api/v1/health")
+        assert health.status_code == 200
+        assert health.headers["strict-transport-security"] == "max-age=31536000"
+
+    prod_app = create_app(settings_override=_production_settings(app_env="production"))
+    with TestClient(prod_app) as prod_client:
+        assert prod_client.get("/docs").status_code == 404
+        assert prod_client.get("/redoc").status_code == 404
+        assert prod_client.get("/openapi.json").status_code == 404
+        assert prod_client.get("/api/v1/health").status_code == 200

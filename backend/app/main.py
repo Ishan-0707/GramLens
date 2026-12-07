@@ -58,6 +58,7 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
     settings = settings_override or get_settings()
     configure_logging(settings.log_level)
 
+    disable_docs = settings.app_env in {"staging", "production"}
     app = FastAPI(
         title=settings.app_name,
         version=settings.app_version,
@@ -65,9 +66,9 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
             "GramLens — Rural Development Intelligence & Planning Platform API "
             "(Monitoring, Reporting, Public Demo & Government Workspaces)"
         ),
-        docs_url=None if settings.app_env == "production" else "/docs",
-        redoc_url=None if settings.app_env == "production" else "/redoc",
-        openapi_url=None if settings.app_env == "production" else "/openapi.json",
+        docs_url=None if disable_docs else "/docs",
+        redoc_url=None if disable_docs else "/redoc",
+        openapi_url=None if disable_docs else "/openapi.json",
         lifespan=lifespan,
     )
     app.state.settings = settings
@@ -146,7 +147,7 @@ def create_app(settings_override: Settings | None = None) -> FastAPI:
         response.headers["X-Frame-Options"] = "DENY"
         response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
         response.headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=()"
-        if settings.app_env == "production":
+        if settings.app_env in {"staging", "production"}:
             response.headers["Strict-Transport-Security"] = "max-age=31536000"
         logger.info(
             "%s %s -> %s (%.2f ms)",

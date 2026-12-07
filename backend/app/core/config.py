@@ -74,7 +74,7 @@ class Settings(BaseSettings):
             raise ValueError(
                 "Development-local authentication must be disabled outside development."
             )
-        if self.app_env != "production":
+        if self.app_env not in {"staging", "production"}:
             return self
 
         if not self.auth_enabled or not self.auth_boundary_configured:
